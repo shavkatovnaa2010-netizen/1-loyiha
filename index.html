@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="load">
+        <div class="box"></div>
+    </div>
+    <div class="nuqta"></div>
+
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: black;
+        }
+
+        .load {
+            width: 150px;
+            height: 2px;
+            background-color: gray;
+            border-radius: 10px;
+        }
+
+        .box {
+            width: 50%;
+            height: 100%;
+            background-color: red;
+            animation: 1.5s aylan linear infinite;
+        }
+
+        @keyframes aylan {
+            0% {
+                transform: translateX(0)
+            }
+
+            100% {
+                transform: translateX(80px)
+            }
+        }
+
+        .nuqta {
+            width: 5px;  
+            height: 5px;
+            top: -5px;
+            left: 50%;
+            transform: translateX(-2%);
+            border-radius: 50%;
+            border: 1px solid;
+            animation: aylan linear infinite;
+            color:red;
+            background-color: red;
+        }
+    </style>
+</body>
+
+</html>

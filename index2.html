@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="aylan"></div>
+    <div class="aylan1"></div>
+    <div class="aylan2"></div>
+    
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: rgb(204, 81, 81);
+            gap: 20px;
+
+        }
+
+
+
+        .aylan,.aylan1,.aylan2 {
+            width: 40px;
+            height: 40px;
+            border-radius: 500px;
+            background-color: rgb(246, 249, 249);
+            animation: puls 1.4s infinite ease-in-out
+
+
+           }
+           .aylan{animation-delay: 0s;}
+           .aylan1{animation-delay: 0.2s;}
+           .aylan2{animation-delay: 0.4s;}
+
+
+
+
+        @keyframes puls {
+
+            0%, 80%, 100% {
+                transform: scale(0.6);
+                opacity: 0.5;
+            }
+
+            40% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+    </style>
+
+</body>
+
+</html>
